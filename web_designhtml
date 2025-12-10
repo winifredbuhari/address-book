@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width= , initial-scale=1.0">
+    <title>demonstration</title>
+<body>
+    <!--this is a simple example on heading and paragragh-->
+
+    <h1>oats and meals</h1>
+    <p>oats and meals is a leading restuarant chain in north america. the head office is  </p>
+    <p>located in the north america, the head office is located in new york</p><br>
+    <p>the locations are:</p>
+    <ul>
+
+        <li> new jersey </li>
+        <li> washington </li>
+        <li> toronto </li>
+        <li> california </li>
+    </ul>
+    <img src="C:\Users\Dell\Pictures\IMG_0379-01.jpeg" width ="500" height="300">
+    <img src="https://tse4.mm.bing.net/th/id/OIP.VaBOw53lfgJZ2tXKGTz3gwAAAA?rs=1&pid=ImgDetMain&o=7&rm=3" width ="500" height="300"> 
+   <p><a href ="#" title= "about us" target="self">About us</a>
+    <a href ="#" title= "branches" target="blank">branches</a>
+    <a href ="#" title= "recipe" target="blank">recipe</a>
+    <a href ="#" title= "submit" target="blank">submit</a>
+    <a href ="#" title= "a recipe" target="blank">a recipe</a>
+    <a href ="#" title= "place your order" target="blank">place your order</a>
+   </p>
+    
+<!--table demo-->
+<table border="black" align="center" cellspacing="14px">
+    <tr>
+    <th>product</th>
+    <th>quantity</th>
+    <th>unit price</th>
+    <th>total-price</th>
+    </tr>
+    <tr>
+        <td>shoes</td>
+        <td>4</td>
+        <td>2000</td>
+        <td>8000</td>
+    </tr>
+    <tr>
+        <td>shirt</td>
+        <td>5</td>
+        <td>5000</td>
+        <td>10000</td> 
+    </tr>
+    <tr>
+    <td>hat</td>
+        <td>3</td>
+        <td>6000</td>
+        <td>150000</td>
+    </tr>
+    <tr>
+        <td>bag</td>
+            <td>2</td>
+            <td>6000</td>
+            <td>150000</td>
+        </tr>
+        </table>
+
+
+
+        <!--classwork-->
+        <table>
+            <table border="black" align="left" cellspacing="10px" width="25px" height="15px">
+            <th colspan="4">SALES BOOK</th>
+        </tr> 
+        <tr>
+            <th rowspan="2">product</th>
+            <th colspan="3">prices</th>
+            </tr>
+
+            <tr>
+            <th>price1</th>
+            <th>price2</th>
+            <th>price3</th>
+            </tr>
+            <tr>
+            <td>shoes</td>
+            <td>4</td>
+            <td>2000</td>
+            <td>8000</td>    
+        </tr>   
+
+        <tr>
+            <td>shoes</td>
+            <td>4</td>
+            <td>2000</td>
+            <td>8000</td>    
+        </tr> 
+        
+        <tr>
+            <td>shoes</td>
+            <td>4</td>
+            <td>2000</td>
+            <td>8000</td>    
+        </tr>   <tr>
+            <td>shoes</td>
+            <td>4</td>
+            <td>2000</td>
+            <td>8000</td>    
+        </tr>   
+</table>
+        <table>
+            <tr>
+            <table border="2" align="right">
+            <th rowspan="3">Day</th>
+            <th colspan="4">SEMINAR</th>
+            </tr>
+            <tr>
+            <th colspan="2">SCHEDULE</th>
+            <th rowspan="2">TOPIC</th>
+        </tr>
+    <tr>
+        <th>begin</th>
+        <th>end</th> 
+        <tr>
+            <td>monday</td>
+            <td>8.00</td>
+            <td>5.00</td>
+            <td>html</td>
+        </tr>
+
+        
+            <tr>
+                <td>monday</td>
+                <td>8.00</td>
+                <td>5.00</td>
+                <td>html</td>
+            </tr>
+
+                <tr>
+                    <td>monday</td>
+                    <td>8.00</td>
+                    <td>5.00</td>
+                    <td>html</td>
+                </tr>
+
+                    <tr>
+                        <td>monday</td>
+                        <td>8.00</td>
+                        <td>5.00</td>
+                        <td>html</td>
+                    </tr>
+
+                    <table>
+                        <tr>
+                        <table border="2" align="left" padding="5px" cellspacing="10px">
+                        <th rowspan="2">Gender</th>
+                        <th colspan="2">average </th>
+                        <th rowspan="2">red eyes</th>
+                    </tr>
+                <tr>
+                    <th>height</th>
+                    <th>weight</th> 
+                </tr>
+
+                <tr>
+                    <td>males</td>
+                    <td>1.9</td>
+                    <td>1.9</td>
+                    <td>40%</td>
+                    </tr>
+
+                    <tr>
+                        <td>males</td>
+                        <td>1.9</td>
+                        <td>1.9</td>
+                        <td>40%</td>
+                        </tr>
+    
+
+                
+                </table>
+</body>
+</html>
